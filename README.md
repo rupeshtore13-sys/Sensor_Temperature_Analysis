@@ -1,1 +1,0 @@
-# Sensor_Temperature_Analysis
